@@ -38,7 +38,7 @@ import androidx.glance.text.TextStyle
 import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
 import com.bisheed.nexuana.MainActivity
-import com.bisheed.nexuana.playback.PlaybackService
+import com.bisheed.nexuana.service.PlaybackService
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.suspendCancellableCoroutine

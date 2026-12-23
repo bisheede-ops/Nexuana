@@ -2,13 +2,13 @@ package com.bisheed.nexuana
 
 import android.app.Application
 import android.os.SystemClock
-import com.bisheed.nexuana.core.preferences.UserPreferencesStore
-import com.bisheed.nexuana.data.local.NexuanaDatabase
-import com.bisheed.nexuana.data.mediastore.MediaStoreScanner
-import com.bisheed.nexuana.data.repository.LibraryRepository
-import com.bisheed.nexuana.data.repository.PlaylistRepository
-import com.bisheed.nexuana.playback.PlaybackController
-import com.bisheed.nexuana.playback.SleepTimerManager
+import com.bisheed.nexuana.core.datastore.UserPreferencesStore
+import com.bisheed.nexuana.core.database.NexuanaDatabase
+import com.bisheed.nexuana.features.library.data.MediaStoreScanner
+import com.bisheed.nexuana.features.library.data.LibraryRepository
+import com.bisheed.nexuana.features.playlists.data.PlaylistRepository
+import com.bisheed.nexuana.core.media.PlaybackController
+import com.bisheed.nexuana.core.media.SleepTimerManager
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

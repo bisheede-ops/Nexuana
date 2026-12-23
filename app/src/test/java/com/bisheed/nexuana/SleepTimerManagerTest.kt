@@ -1,7 +1,7 @@
 package com.bisheed.nexuana
 
-import com.bisheed.nexuana.playback.SleepTimerManager
-import com.bisheed.nexuana.playback.SleepTimerState
+import com.bisheed.nexuana.core.media.SleepTimerManager
+import com.bisheed.nexuana.core.media.SleepTimerState
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.advanceTimeBy
 import kotlinx.coroutines.test.runCurrent
