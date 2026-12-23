@@ -1,13 +1,13 @@
 package com.bisheed.nexuana
 
-import com.bisheed.nexuana.data.local.dao.TrackDao
-import com.bisheed.nexuana.data.local.entity.TrackEntity
-import com.bisheed.nexuana.data.mediastore.folderKeyFromDocumentId
-import com.bisheed.nexuana.data.mediastore.isInFolders
-import com.bisheed.nexuana.data.mediastore.isSupportedFile
-import com.bisheed.nexuana.data.repository.LibraryRepository
-import com.bisheed.nexuana.data.repository.groupAlbums
-import com.bisheed.nexuana.data.repository.searchTracks
+import com.bisheed.nexuana.core.database.dao.TrackDao
+import com.bisheed.nexuana.core.database.entity.TrackEntity
+import com.bisheed.nexuana.features.library.data.folderKeyFromDocumentId
+import com.bisheed.nexuana.features.library.data.isInFolders
+import com.bisheed.nexuana.features.library.data.isSupportedFile
+import com.bisheed.nexuana.features.library.data.LibraryRepository
+import com.bisheed.nexuana.features.library.data.groupAlbums
+import com.bisheed.nexuana.features.library.data.searchTracks
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
